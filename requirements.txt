@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+redis
+langdetect
+openai
+gtts
+python-dotenv
